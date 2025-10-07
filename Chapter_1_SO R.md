@@ -11,3 +11,20 @@ Ciri utama IaaS adalah skalabilitas tinggi, fleksibilitas, dan pembayaran berdas
 # Section 1.4 Komponen Utama dalam IaaS
 
 IaaS terdiri atas beberapa komponen penting, yaitu server virtual, penyimpanan cloud, jaringan virtual, dan sistem operasi. Semua komponen ini dikelola melalui dashboard atau API yang disediakan oleh penyedia layanan cloud.
+
+1.5 Arsitektur IaaS
+
+Arsitektur IaaS dibangun di atas lapisan virtualisasi yang menghubungkan perangkat keras fisik dengan mesin virtual. Hypervisor bertugas membagi sumber daya agar beberapa mesin virtual dapat berjalan secara bersamaan dan efisien di satu server.
+
+# Section 1.6 Cara Kerja IaaS
+
+IaaS bekerja dengan cara menyediakan sumber daya infrastruktur melalui portal atau API. Pengguna memilih konfigurasi yang diinginkan, lalu penyedia cloud akan secara otomatis membuat, menjalankan, dan mengelola infrastruktur virtual tersebut.
+
+# Section 1.7 Contoh Platform IaaS Populer
+
+Beberapa platform IaaS yang populer adalah Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), IBM Cloud, dan DigitalOcean. Layanan ini banyak digunakan untuk hosting website, big data, dan aplikasi enterprise.
+
+# Section 1.8 Kelebihan dan Kekurangan IaaS
+
+Kelebihan IaaS meliputi efisiensi biaya, fleksibilitas tinggi, dan kemudahan pengelolaan. Namun, kekurangannya adalah ketergantungan terhadap koneksi internet serta potensi risiko keamanan jika konfigurasi tidak dilakukan dengan baik.
+

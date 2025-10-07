@@ -28,3 +28,18 @@ Beberapa platform IaaS yang populer adalah Amazon Web Services (AWS), Microsoft 
 
 Kelebihan IaaS meliputi efisiensi biaya, fleksibilitas tinggi, dan kemudahan pengelolaan. Namun, kekurangannya adalah ketergantungan terhadap koneksi internet serta potensi risiko keamanan jika konfigurasi tidak dilakukan dengan baik.
 
+# Section 1.9 Perbandingan IaaS dengan PaaS dan SaaS
+
+IaaS menyediakan infrastruktur dasar, sedangkan PaaS menyediakan platform untuk pengembangan aplikasi, dan SaaS menyediakan perangkat lunak siap pakai. IaaS memberi kontrol paling tinggi kepada pengguna dibanding dua model lainnya.
+
+# Section 1.10 Keamanan dan Privasi pada IaaS
+
+Keamanan pada IaaS melibatkan perlindungan data pengguna melalui enkripsi, autentikasi, firewall, dan manajemen identitas. Pengguna juga harus memastikan konfigurasi keamanan sesuai standar agar terhindar dari kebocoran data.
+
+# Sectin 1.11 Penerapan IaaS dalam Dunia Nyata
+
+IaaS banyak digunakan oleh perusahaan untuk menjalankan server web, sistem cadangan data, dan lingkungan pengujian aplikasi. Layanan ini memungkinkan perusahaan menghemat biaya infrastruktur tanpa mengurangi performa.
+
+# Section 1.12 Tren dan Masa Depan IaaS
+
+Masa depan IaaS mengarah pada penggunaan teknologi otomatisasi, kecerdasan buatan (AI), dan edge computing. Layanan IaaS akan semakin efisien, ramah lingkungan, serta mampu mendukung kebutuhan data besar di era digital.
